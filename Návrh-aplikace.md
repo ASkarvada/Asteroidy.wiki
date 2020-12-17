@@ -46,9 +46,11 @@ V aplikace bude existovat pouze jedna role. Role "čtenáře" zobrazovaných inf
 Data budou získány pomocí API ze stránek společnosti NASA:
 > https://api.nasa.gov/
 
-Jedná se o API přesně nazvanou **Neo - Feed**
+Jedná se o API přesně nazvanou **Neo - Feed** ze skupiny **Asteroids - NeoWs**
 > GET https://api.nasa.gov/neo/rest/v1/feed?start_date=START_DATE&end_date=END_DATE&api_key=API_KEY
 
 Příklad zobrazovaných dat:
 > https://api.nasa.gov/neo/rest/v1/feed?start_date=2015-09-07&end_date=2015-09-08&api_key=DEMO_KEY 
 
+## Způsob aktualizace
+Aktualizace se bude provádět každých 5 minut, pokud bude zařízení připojené k internetu. V případě nedostupnosti internetového připojení se zobrazí poslední aktualizovaná data.
